@@ -1,7 +1,7 @@
 "use strict";
 
 
-const ANNIVERSARY_DATE = "2025-12-11";
+const ANNIVERSARY_DATE = "2026-07-22";
 const GIRL_NAME = "xiao";
 const BOY_NAME = "milo";
 
